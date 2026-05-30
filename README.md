@@ -40,7 +40,7 @@ You don't know this is happening because Obsidian doesn't tell you. vault-pulse 
 ## Install
 
 ```bash
-git clone https://github.com/TinkerLabsL3C/vault-pulse.git
+git clone https://github.com/always-tinkering/vault-pulse.git
 cd vault-pulse
 python3 vault_pulse.py ~/path/to/your/vault
 ```

@@ -40,7 +40,7 @@ It gives you a single 0-100 score. Mine was **40 out of 100.**
 **How to use it:**
 
 ```bash
-git clone https://github.com/TinkerLabsL3C/vault-pulse.git
+git clone https://github.com/always-tinkering/vault-pulse.git
 python3 vault-pulse/vault_pulse.py ~/path/to/vault
 ```
 
@@ -52,7 +52,7 @@ There's an optional `--ai` flag that uses Claude to give you 5 prioritized fix s
 
 Also open to feature requests — the whole thing is ~450 lines in one Python file. If there's a check you wish it ran, I can probably add it in an afternoon.
 
-GitHub: https://github.com/TinkerLabsL3C/vault-pulse
+GitHub: https://github.com/always-tinkering/vault-pulse
 
 ---
 
@@ -79,7 +79,7 @@ It's one Python file, zero dependencies, read-only, scans in under a second. Opt
 
 Would love to hear if other PKM practitioners experience the same kind of silent vault decay, and what your maintenance workflow looks like.
 
-GitHub: https://github.com/TinkerLabsL3C/vault-pulse
+GitHub: https://github.com/always-tinkering/vault-pulse
 
 ---
 
@@ -112,7 +112,7 @@ There's an optional `--ai` flag that calls Claude for prioritized suggestions, b
 
 **Install:**
 ```bash
-git clone https://github.com/TinkerLabsL3C/vault-pulse.git
+git clone https://github.com/always-tinkering/vault-pulse.git
 python3 vault-pulse/vault_pulse.py ~/path/to/vault
 ```
 
@@ -121,7 +121,7 @@ I'd love feedback on:
 - What checks are missing? (I'm thinking about: duplicate note detection, frontmatter consistency, attachment hygiene)
 - Would you want this as an Obsidian plugin instead of a CLI?
 
-GitHub: https://github.com/TinkerLabsL3C/vault-pulse
+GitHub: https://github.com/always-tinkering/vault-pulse
 
 ---
 
@@ -137,7 +137,7 @@ So I built vault-pulse — one Python file, zero deps, scans 900+ notes in 0.46 
 
 What's your score?
 
-github.com/TinkerLabsL3C/vault-pulse
+github.com/always-tinkering/vault-pulse
 
 **Option B — the problem hook:**
 
@@ -151,7 +151,7 @@ Built a CLI that tells you exactly where:
 
 One file. Zero deps. Read-only.
 
-github.com/TinkerLabsL3C/vault-pulse
+github.com/always-tinkering/vault-pulse
 
 **Option C — the builder hook:**
 
@@ -163,7 +163,7 @@ So I built vault-pulse. Single Python file. Gives your vault a 0-100 health scor
 
 Open source, read-only, zero deps.
 
-github.com/TinkerLabsL3C/vault-pulse
+github.com/always-tinkering/vault-pulse
 
 ---
 
@@ -186,7 +186,7 @@ Design choices:
 
 The scoring formula is deliberately simple and transparent (four equally-weighted components, exact formulas in the README). It's probably wrong in interesting ways — I'd love feedback on how to weight things better.
 
-https://github.com/TinkerLabsL3C/vault-pulse
+https://github.com/always-tinkering/vault-pulse
 
 ---
 
@@ -211,4 +211,4 @@ https://github.com/TinkerLabsL3C/vault-pulse
 
 **The ask matters:** "What's your score?" is better than "What do you think?" People love sharing numbers. The score is your viral mechanism.
 
-**Update the GitHub URL** in all posts before publishing — replace `TinkerLabsL3C` with your actual GitHub org/username.
+**Update the GitHub URL** in all posts before publishing — replace `always-tinkering` with your actual GitHub org/username.
